@@ -2,7 +2,7 @@
 
 About Me
 
-I am Anushka Vinchurkar, an 18-year-old BCA student with a strong interest in technology and continuous learning. My focus is on building a solid foundation in computer applications while developing skills in programming, problem-solving, and software development.
+I am Anushka Vinchurkar, an 20-year-old BCA student with a strong interest in technology and continuous learning. My focus is on building a solid foundation in computer applications while developing skills in programming, problem-solving, and software development.
 
 
 ---
